@@ -9,3 +9,11 @@ Repairing the damage on a credit report and numerous financial accounts is pains
 * Contact your state's Department of Licensing or Dept. of Motor Vehicles
 * File a police report and getting a case number.
 * File an identity theft record with the FTC.
+
+***
+Sources:
+1. Tara Siegel Bernard, Tiffany Hsu, Nicole Perlroth and Ron Lieber. "Equifax Says Cyberattack May Have Affected 143 Million in the U.S." The New York Times, https://www.nytimes.com/2017/09/07/business/equifax-cyberattack.html
+
+1. "Equifax Data Breach Settlement." Federal Trade Commission, https://www.ftc.gov/enforcement/refunds/equifax-data-breach-settlement
+
+1. Reporting identity theft with the Federal Trade Commission, https://www.identitytheft.gov/
