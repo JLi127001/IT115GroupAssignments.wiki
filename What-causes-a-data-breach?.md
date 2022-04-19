@@ -11,6 +11,8 @@ Stealing one’s devices to access the information on it and all other devices c
 Human error accidently giving away sensitive information. This could be a deliberately giving away sensitive information about the company or accidently falling for a phishing scam. 
 
 
+***
+
 Sources: WHOA.com, &amp; WHOA.com. (2018, October 26). Data breach 101: Top 5 reasons it happens. WHOA.com. Retrieved April 19, 2022, from https://www.whoa.com/data-breach-101-top-5-reasons-it-happens/ 
 
 8 most common causes of Data Breach. Sutcliffe Insurance. (2018, October 8). Retrieved April 19, 2022, from https://www.sutcliffeinsurance.co.uk/news/8-most-common-causes-of-data-breach/ 
