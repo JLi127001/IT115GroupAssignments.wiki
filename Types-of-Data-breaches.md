@@ -1,4 +1,3 @@
-# Types of Data Breaches
 There are many different ways that data breaches can occur, whether it is through accident, a physical breach, or an electronic attack. 
 Types of data breaches include but are not limited to:
 ### Physical Data Breaches
